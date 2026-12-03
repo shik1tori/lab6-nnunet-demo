@@ -1,0 +1,1388 @@
+{
+    "foreground_mean": {
+        "Dice": 0.8579077126032144,
+        "FN": 225.97115384615387,
+        "FP": 248.9903846153846,
+        "IoU": 0.7536692748864784,
+        "TN": 61604.81730769231,
+        "TP": 1450.4711538461538,
+        "n_pred": 1699.4615384615386,
+        "n_ref": 1676.4423076923076
+    },
+    "mean": {
+        "1": {
+            "Dice": 0.8659329344582345,
+            "FN": 232.92307692307693,
+            "FP": 238.23076923076923,
+            "IoU": 0.7661086120204608,
+            "TN": 61528.36538461538,
+            "TP": 1530.7307692307693,
+            "n_pred": 1768.9615384615386,
+            "n_ref": 1763.6538461538462
+        },
+        "2": {
+            "Dice": 0.8498824907481944,
+            "FN": 219.01923076923077,
+            "FP": 259.75,
+            "IoU": 0.7412299377524959,
+            "TN": 61681.269230769234,
+            "TP": 1370.2115384615386,
+            "n_pred": 1629.9615384615386,
+            "n_ref": 1589.2307692307693
+        }
+    },
+    "metric_per_case": [
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9093067426400759,
+                    "FN": 220,
+                    "FP": 162,
+                    "IoU": 0.8336961253809316,
+                    "TN": 51463,
+                    "TP": 1915,
+                    "n_pred": 2077,
+                    "n_ref": 2135
+                },
+                "2": {
+                    "Dice": 0.8761061946902655,
+                    "FN": 155,
+                    "FP": 181,
+                    "IoU": 0.7795275590551181,
+                    "TN": 52236,
+                    "TP": 1188,
+                    "n_pred": 1369,
+                    "n_ref": 1343
+                }
+            },
+            "prediction_file": "/home/kali/nnunet_data/nnUNet_results/Dataset004_Hippocampus/nnUNetTrainer_5epochs__nnUNetPlans__2d/fold_0/validation/hippocampus_017.nii.gz",
+            "reference_file": "/home/kali/nnunet_data/nnUNet_preprocessed/Dataset004_Hippocampus/gt_segmentations/hippocampus_017.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8413865546218487,
+                    "FN": 286,
+                    "FP": 318,
+                    "IoU": 0.7262012692656392,
+                    "TN": 67166,
+                    "TP": 1602,
+                    "n_pred": 1920,
+                    "n_ref": 1888
+                },
+                "2": {
+                    "Dice": 0.8139223560910308,
+                    "FN": 252,
+                    "FP": 304,
+                    "IoU": 0.6862302483069977,
+                    "TN": 67600,
+                    "TP": 1216,
+                    "n_pred": 1520,
+                    "n_ref": 1468
+                }
+            },
+            "prediction_file": "/home/kali/nnunet_data/nnUNet_results/Dataset004_Hippocampus/nnUNetTrainer_5epochs__nnUNetPlans__2d/fold_0/validation/hippocampus_019.nii.gz",
+            "reference_file": "/home/kali/nnunet_data/nnUNet_preprocessed/Dataset004_Hippocampus/gt_segmentations/hippocampus_019.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9166891345376112,
+                    "FN": 155,
+                    "FP": 154,
+                    "IoU": 0.8461921353907417,
+                    "TN": 58183,
+                    "TP": 1700,
+                    "n_pred": 1854,
+                    "n_ref": 1855
+                },
+                "2": {
+                    "Dice": 0.8830354343054249,
+                    "FN": 160,
+                    "FP": 213,
+                    "IoU": 0.7905670971364402,
+                    "TN": 58411,
+                    "TP": 1408,
+                    "n_pred": 1621,
+                    "n_ref": 1568
+                }
+            },
+            "prediction_file": "/home/kali/nnunet_data/nnUNet_results/Dataset004_Hippocampus/nnUNetTrainer_5epochs__nnUNetPlans__2d/fold_0/validation/hippocampus_033.nii.gz",
+            "reference_file": "/home/kali/nnunet_data/nnUNet_preprocessed/Dataset004_Hippocampus/gt_segmentations/hippocampus_033.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8710117262067085,
+                    "FN": 270,
+                    "FP": 203,
+                    "IoU": 0.7714975845410628,
+                    "TN": 58795,
+                    "TP": 1597,
+                    "n_pred": 1800,
+                    "n_ref": 1867
+                },
+                "2": {
+                    "Dice": 0.8522314049586777,
+                    "FN": 294,
+                    "FP": 153,
+                    "IoU": 0.7425115207373272,
+                    "TN": 59129,
+                    "TP": 1289,
+                    "n_pred": 1442,
+                    "n_ref": 1583
+                }
+            },
+            "prediction_file": "/home/kali/nnunet_data/nnUNet_results/Dataset004_Hippocampus/nnUNetTrainer_5epochs__nnUNetPlans__2d/fold_0/validation/hippocampus_035.nii.gz",
+            "reference_file": "/home/kali/nnunet_data/nnUNet_preprocessed/Dataset004_Hippocampus/gt_segmentations/hippocampus_035.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7997492948918834,
+                    "FN": 302,
+                    "FP": 337,
+                    "IoU": 0.6663185378590079,
+                    "TN": 53573,
+                    "TP": 1276,
+                    "n_pred": 1613,
+                    "n_ref": 1578
+                },
+                "2": {
+                    "Dice": 0.808,
+                    "FN": 304,
+                    "FP": 320,
+                    "IoU": 0.6778523489932886,
+                    "TN": 53551,
+                    "TP": 1313,
+                    "n_pred": 1633,
+                    "n_ref": 1617
+                }
+            },
+            "prediction_file": "/home/kali/nnunet_data/nnUNet_results/Dataset004_Hippocampus/nnUNetTrainer_5epochs__nnUNetPlans__2d/fold_0/validation/hippocampus_037.nii.gz",
+            "reference_file": "/home/kali/nnunet_data/nnUNet_preprocessed/Dataset004_Hippocampus/gt_segmentations/hippocampus_037.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8799574128293851,
+                    "FN": 255,
+                    "FP": 196,
+                    "IoU": 0.7856463878326996,
+                    "TN": 62156,
+                    "TP": 1653,
+                    "n_pred": 1849,
+                    "n_ref": 1908
+                },
+                "2": {
+                    "Dice": 0.8787366046249295,
+                    "FN": 262,
+                    "FP": 168,
+                    "IoU": 0.783702213279678,
+                    "TN": 62272,
+                    "TP": 1558,
+                    "n_pred": 1726,
+                    "n_ref": 1820
+                }
+            },
+            "prediction_file": "/home/kali/nnunet_data/nnUNet_results/Dataset004_Hippocampus/nnUNetTrainer_5epochs__nnUNetPlans__2d/fold_0/validation/hippocampus_049.nii.gz",
+            "reference_file": "/home/kali/nnunet_data/nnUNet_preprocessed/Dataset004_Hippocampus/gt_segmentations/hippocampus_049.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.885255145193121,
+                    "FN": 277,
+                    "FP": 130,
+                    "IoU": 0.7941325240263025,
+                    "TN": 68743,
+                    "TP": 1570,
+                    "n_pred": 1700,
+                    "n_ref": 1847
+                },
+                "2": {
+                    "Dice": 0.8871544715447155,
+                    "FN": 150,
+                    "FP": 197,
+                    "IoU": 0.7971946230274694,
+                    "TN": 69009,
+                    "TP": 1364,
+                    "n_pred": 1561,
+                    "n_ref": 1514
+                }
+            },
+            "prediction_file": "/home/kali/nnunet_data/nnUNet_results/Dataset004_Hippocampus/nnUNetTrainer_5epochs__nnUNetPlans__2d/fold_0/validation/hippocampus_052.nii.gz",
+            "reference_file": "/home/kali/nnunet_data/nnUNet_preprocessed/Dataset004_Hippocampus/gt_segmentations/hippocampus_052.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8974082073434125,
+                    "FN": 68,
+                    "FP": 312,
+                    "IoU": 0.8139079333986288,
+                    "TN": 72994,
+                    "TP": 1662,
+                    "n_pred": 1974,
+                    "n_ref": 1730
+                },
+                "2": {
+                    "Dice": 0.8893893893893894,
+                    "FN": 143,
+                    "FP": 299,
+                    "IoU": 0.800811176205498,
+                    "TN": 72817,
+                    "TP": 1777,
+                    "n_pred": 2076,
+                    "n_ref": 1920
+                }
+            },
+            "prediction_file": "/home/kali/nnunet_data/nnUNet_results/Dataset004_Hippocampus/nnUNetTrainer_5epochs__nnUNetPlans__2d/fold_0/validation/hippocampus_065.nii.gz",
+            "reference_file": "/home/kali/nnunet_data/nnUNet_preprocessed/Dataset004_Hippocampus/gt_segmentations/hippocampus_065.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8766697732214973,
+                    "FN": 239,
+                    "FP": 158,
+                    "IoU": 0.7804203539823009,
+                    "TN": 61684,
+                    "TP": 1411,
+                    "n_pred": 1569,
+                    "n_ref": 1650
+                },
+                "2": {
+                    "Dice": 0.8874329958308517,
+                    "FN": 231,
+                    "FP": 147,
+                    "IoU": 0.797644539614561,
+                    "TN": 61624,
+                    "TP": 1490,
+                    "n_pred": 1637,
+                    "n_ref": 1721
+                }
+            },
+            "prediction_file": "/home/kali/nnunet_data/nnUNet_results/Dataset004_Hippocampus/nnUNetTrainer_5epochs__nnUNetPlans__2d/fold_0/validation/hippocampus_083.nii.gz",
+            "reference_file": "/home/kali/nnunet_data/nnUNet_preprocessed/Dataset004_Hippocampus/gt_segmentations/hippocampus_083.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9115677672592934,
+                    "FN": 136,
+                    "FP": 247,
+                    "IoU": 0.8375053033517182,
+                    "TN": 70443,
+                    "TP": 1974,
+                    "n_pred": 2221,
+                    "n_ref": 2110
+                },
+                "2": {
+                    "Dice": 0.8643332369106161,
+                    "FN": 274,
+                    "FP": 195,
+                    "IoU": 0.761079979623026,
+                    "TN": 70837,
+                    "TP": 1494,
+                    "n_pred": 1689,
+                    "n_ref": 1768
+                }
+            },
+            "prediction_file": "/home/kali/nnunet_data/nnUNet_results/Dataset004_Hippocampus/nnUNetTrainer_5epochs__nnUNetPlans__2d/fold_0/validation/hippocampus_088.nii.gz",
+            "reference_file": "/home/kali/nnunet_data/nnUNet_preprocessed/Dataset004_Hippocampus/gt_segmentations/hippocampus_088.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8795676788471436,
+                    "FN": 335,
+                    "FP": 133,
+                    "IoU": 0.7850252641249426,
+                    "TN": 71823,
+                    "TP": 1709,
+                    "n_pred": 1842,
+                    "n_ref": 2044
+                },
+                "2": {
+                    "Dice": 0.8729609490855166,
+                    "FN": 191,
+                    "FP": 323,
+                    "IoU": 0.7745614035087719,
+                    "TN": 71720,
+                    "TP": 1766,
+                    "n_pred": 2089,
+                    "n_ref": 1957
+                }
+            },
+            "prediction_file": "/home/kali/nnunet_data/nnUNet_results/Dataset004_Hippocampus/nnUNetTrainer_5epochs__nnUNetPlans__2d/fold_0/validation/hippocampus_090.nii.gz",
+            "reference_file": "/home/kali/nnunet_data/nnUNet_preprocessed/Dataset004_Hippocampus/gt_segmentations/hippocampus_090.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9225141336880612,
+                    "FN": 101,
+                    "FP": 132,
+                    "IoU": 0.8561728395061728,
+                    "TN": 50516,
+                    "TP": 1387,
+                    "n_pred": 1519,
+                    "n_ref": 1488
+                },
+                "2": {
+                    "Dice": 0.8819691577698695,
+                    "FN": 167,
+                    "FP": 231,
+                    "IoU": 0.7888594164456233,
+                    "TN": 50251,
+                    "TP": 1487,
+                    "n_pred": 1718,
+                    "n_ref": 1654
+                }
+            },
+            "prediction_file": "/home/kali/nnunet_data/nnUNet_results/Dataset004_Hippocampus/nnUNetTrainer_5epochs__nnUNetPlans__2d/fold_0/validation/hippocampus_092.nii.gz",
+            "reference_file": "/home/kali/nnunet_data/nnUNet_preprocessed/Dataset004_Hippocampus/gt_segmentations/hippocampus_092.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8907014681892332,
+                    "FN": 280,
+                    "FP": 189,
+                    "IoU": 0.8029411764705883,
+                    "TN": 62594,
+                    "TP": 1911,
+                    "n_pred": 2100,
+                    "n_ref": 2191
+                },
+                "2": {
+                    "Dice": 0.8853850818677986,
+                    "FN": 134,
+                    "FP": 244,
+                    "IoU": 0.794341675734494,
+                    "TN": 63136,
+                    "TP": 1460,
+                    "n_pred": 1704,
+                    "n_ref": 1594
+                }
+            },
+            "prediction_file": "/home/kali/nnunet_data/nnUNet_results/Dataset004_Hippocampus/nnUNetTrainer_5epochs__nnUNetPlans__2d/fold_0/validation/hippocampus_095.nii.gz",
+            "reference_file": "/home/kali/nnunet_data/nnUNet_preprocessed/Dataset004_Hippocampus/gt_segmentations/hippocampus_095.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8935611038107752,
+                    "FN": 211,
+                    "FP": 194,
+                    "IoU": 0.8076009501187649,
+                    "TN": 63345,
+                    "TP": 1700,
+                    "n_pred": 1894,
+                    "n_ref": 1911
+                },
+                "2": {
+                    "Dice": 0.8805740645822655,
+                    "FN": 317,
+                    "FP": 149,
+                    "IoU": 0.7866300366300366,
+                    "TN": 63266,
+                    "TP": 1718,
+                    "n_pred": 1867,
+                    "n_ref": 2035
+                }
+            },
+            "prediction_file": "/home/kali/nnunet_data/nnUNet_results/Dataset004_Hippocampus/nnUNetTrainer_5epochs__nnUNetPlans__2d/fold_0/validation/hippocampus_107.nii.gz",
+            "reference_file": "/home/kali/nnunet_data/nnUNet_preprocessed/Dataset004_Hippocampus/gt_segmentations/hippocampus_107.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.89591507039003,
+                    "FN": 118,
+                    "FP": 333,
+                    "IoU": 0.8114548494983278,
+                    "TN": 68204,
+                    "TP": 1941,
+                    "n_pred": 2274,
+                    "n_ref": 2059
+                },
+                "2": {
+                    "Dice": 0.8849701573521432,
+                    "FN": 250,
+                    "FP": 174,
+                    "IoU": 0.7936739659367397,
+                    "TN": 68541,
+                    "TP": 1631,
+                    "n_pred": 1805,
+                    "n_ref": 1881
+                }
+            },
+            "prediction_file": "/home/kali/nnunet_data/nnUNet_results/Dataset004_Hippocampus/nnUNetTrainer_5epochs__nnUNetPlans__2d/fold_0/validation/hippocampus_108.nii.gz",
+            "reference_file": "/home/kali/nnunet_data/nnUNet_preprocessed/Dataset004_Hippocampus/gt_segmentations/hippocampus_108.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8828451882845189,
+                    "FN": 235,
+                    "FP": 157,
+                    "IoU": 0.7902621722846442,
+                    "TN": 62579,
+                    "TP": 1477,
+                    "n_pred": 1634,
+                    "n_ref": 1712
+                },
+                "2": {
+                    "Dice": 0.889943074003795,
+                    "FN": 110,
+                    "FP": 238,
+                    "IoU": 0.8017094017094017,
+                    "TN": 62693,
+                    "TP": 1407,
+                    "n_pred": 1645,
+                    "n_ref": 1517
+                }
+            },
+            "prediction_file": "/home/kali/nnunet_data/nnUNet_results/Dataset004_Hippocampus/nnUNetTrainer_5epochs__nnUNetPlans__2d/fold_0/validation/hippocampus_123.nii.gz",
+            "reference_file": "/home/kali/nnunet_data/nnUNet_preprocessed/Dataset004_Hippocampus/gt_segmentations/hippocampus_123.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8354922279792746,
+                    "FN": 367,
+                    "FP": 141,
+                    "IoU": 0.7174638487208009,
+                    "TN": 68636,
+                    "TP": 1290,
+                    "n_pred": 1431,
+                    "n_ref": 1657
+                },
+                "2": {
+                    "Dice": 0.808,
+                    "FN": 160,
+                    "FP": 272,
+                    "IoU": 0.6778523489932886,
+                    "TN": 69093,
+                    "TP": 909,
+                    "n_pred": 1181,
+                    "n_ref": 1069
+                }
+            },
+            "prediction_file": "/home/kali/nnunet_data/nnUNet_results/Dataset004_Hippocampus/nnUNetTrainer_5epochs__nnUNetPlans__2d/fold_0/validation/hippocampus_125.nii.gz",
+            "reference_file": "/home/kali/nnunet_data/nnUNet_preprocessed/Dataset004_Hippocampus/gt_segmentations/hippocampus_125.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8953722334004024,
+                    "FN": 109,
+                    "FP": 203,
+                    "IoU": 0.8105646630236795,
+                    "TN": 62613,
+                    "TP": 1335,
+                    "n_pred": 1538,
+                    "n_ref": 1444
+                },
+                "2": {
+                    "Dice": 0.8819444444444444,
+                    "FN": 257,
+                    "FP": 185,
+                    "IoU": 0.7888198757763976,
+                    "TN": 62167,
+                    "TP": 1651,
+                    "n_pred": 1836,
+                    "n_ref": 1908
+                }
+            },
+            "prediction_file": "/home/kali/nnunet_data/nnUNet_results/Dataset004_Hippocampus/nnUNetTrainer_5epochs__nnUNetPlans__2d/fold_0/validation/hippocampus_157.nii.gz",
+            "reference_file": "/home/kali/nnunet_data/nnUNet_preprocessed/Dataset004_Hippocampus/gt_segmentations/hippocampus_157.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7450980392156863,
+                    "FN": 104,
+                    "FP": 988,
+                    "IoU": 0.59375,
+                    "TN": 89808,
+                    "TP": 1596,
+                    "n_pred": 2584,
+                    "n_ref": 1700
+                },
+                "2": {
+                    "Dice": 0.7537869062901156,
+                    "FN": 701,
+                    "FP": 258,
+                    "IoU": 0.6048619695096827,
+                    "TN": 90069,
+                    "TP": 1468,
+                    "n_pred": 1726,
+                    "n_ref": 2169
+                }
+            },
+            "prediction_file": "/home/kali/nnunet_data/nnUNet_results/Dataset004_Hippocampus/nnUNetTrainer_5epochs__nnUNetPlans__2d/fold_0/validation/hippocampus_164.nii.gz",
+            "reference_file": "/home/kali/nnunet_data/nnUNet_preprocessed/Dataset004_Hippocampus/gt_segmentations/hippocampus_164.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8750444998220007,
+                    "FN": 134,
+                    "FP": 217,
+                    "IoU": 0.7778481012658228,
+                    "TN": 61600,
+                    "TP": 1229,
+                    "n_pred": 1446,
+                    "n_ref": 1363
+                },
+                "2": {
+                    "Dice": 0.8598256203890007,
+                    "FN": 214,
+                    "FP": 204,
+                    "IoU": 0.7541176470588236,
+                    "TN": 61480,
+                    "TP": 1282,
+                    "n_pred": 1486,
+                    "n_ref": 1496
+                }
+            },
+            "prediction_file": "/home/kali/nnunet_data/nnUNet_results/Dataset004_Hippocampus/nnUNetTrainer_5epochs__nnUNetPlans__2d/fold_0/validation/hippocampus_169.nii.gz",
+            "reference_file": "/home/kali/nnunet_data/nnUNet_preprocessed/Dataset004_Hippocampus/gt_segmentations/hippocampus_169.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8895800933125972,
+                    "FN": 145,
+                    "FP": 210,
+                    "IoU": 0.8011204481792717,
+                    "TN": 52500,
+                    "TP": 1430,
+                    "n_pred": 1640,
+                    "n_ref": 1575
+                },
+                "2": {
+                    "Dice": 0.8578471651602301,
+                    "FN": 120,
+                    "FP": 226,
+                    "IoU": 0.7510791366906475,
+                    "TN": 52895,
+                    "TP": 1044,
+                    "n_pred": 1270,
+                    "n_ref": 1164
+                }
+            },
+            "prediction_file": "/home/kali/nnunet_data/nnUNet_results/Dataset004_Hippocampus/nnUNetTrainer_5epochs__nnUNetPlans__2d/fold_0/validation/hippocampus_175.nii.gz",
+            "reference_file": "/home/kali/nnunet_data/nnUNet_preprocessed/Dataset004_Hippocampus/gt_segmentations/hippocampus_175.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8989547038327527,
+                    "FN": 164,
+                    "FP": 213,
+                    "IoU": 0.8164556962025317,
+                    "TN": 54541,
+                    "TP": 1677,
+                    "n_pred": 1890,
+                    "n_ref": 1841
+                },
+                "2": {
+                    "Dice": 0.8615130219098801,
+                    "FN": 230,
+                    "FP": 105,
+                    "IoU": 0.756717501815541,
+                    "TN": 55218,
+                    "TP": 1042,
+                    "n_pred": 1147,
+                    "n_ref": 1272
+                }
+            },
+            "prediction_file": "/home/kali/nnunet_data/nnUNet_results/Dataset004_Hippocampus/nnUNetTrainer_5epochs__nnUNetPlans__2d/fold_0/validation/hippocampus_185.nii.gz",
+            "reference_file": "/home/kali/nnunet_data/nnUNet_preprocessed/Dataset004_Hippocampus/gt_segmentations/hippocampus_185.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9018677734954047,
+                    "FN": 144,
+                    "FP": 187,
+                    "IoU": 0.8212742980561555,
+                    "TN": 55868,
+                    "TP": 1521,
+                    "n_pred": 1708,
+                    "n_ref": 1665
+                },
+                "2": {
+                    "Dice": 0.8665726375176305,
+                    "FN": 108,
+                    "FP": 365,
+                    "IoU": 0.7645594823295172,
+                    "TN": 55711,
+                    "TP": 1536,
+                    "n_pred": 1901,
+                    "n_ref": 1644
+                }
+            },
+            "prediction_file": "/home/kali/nnunet_data/nnUNet_results/Dataset004_Hippocampus/nnUNetTrainer_5epochs__nnUNetPlans__2d/fold_0/validation/hippocampus_190.nii.gz",
+            "reference_file": "/home/kali/nnunet_data/nnUNet_preprocessed/Dataset004_Hippocampus/gt_segmentations/hippocampus_190.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8805586181550901,
+                    "FN": 163,
+                    "FP": 162,
+                    "IoU": 0.7866053841103086,
+                    "TN": 50977,
+                    "TP": 1198,
+                    "n_pred": 1360,
+                    "n_ref": 1361
+                },
+                "2": {
+                    "Dice": 0.8622908622908623,
+                    "FN": 193,
+                    "FP": 235,
+                    "IoU": 0.7579185520361991,
+                    "TN": 50732,
+                    "TP": 1340,
+                    "n_pred": 1575,
+                    "n_ref": 1533
+                }
+            },
+            "prediction_file": "/home/kali/nnunet_data/nnUNet_results/Dataset004_Hippocampus/nnUNetTrainer_5epochs__nnUNetPlans__2d/fold_0/validation/hippocampus_194.nii.gz",
+            "reference_file": "/home/kali/nnunet_data/nnUNet_preprocessed/Dataset004_Hippocampus/gt_segmentations/hippocampus_194.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8810442005339661,
+                    "FN": 157,
+                    "FP": 244,
+                    "IoU": 0.7873806998939554,
+                    "TN": 65506,
+                    "TP": 1485,
+                    "n_pred": 1729,
+                    "n_ref": 1642
+                },
+                "2": {
+                    "Dice": 0.8648215002005616,
+                    "FN": 153,
+                    "FP": 184,
+                    "IoU": 0.7618374558303886,
+                    "TN": 65977,
+                    "TP": 1078,
+                    "n_pred": 1262,
+                    "n_ref": 1231
+                }
+            },
+            "prediction_file": "/home/kali/nnunet_data/nnUNet_results/Dataset004_Hippocampus/nnUNetTrainer_5epochs__nnUNetPlans__2d/fold_0/validation/hippocampus_204.nii.gz",
+            "reference_file": "/home/kali/nnunet_data/nnUNet_preprocessed/Dataset004_Hippocampus/gt_segmentations/hippocampus_204.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8413793103448276,
+                    "FN": 155,
+                    "FP": 282,
+                    "IoU": 0.7261904761904762,
+                    "TN": 46532,
+                    "TP": 1159,
+                    "n_pred": 1441,
+                    "n_ref": 1314
+                },
+                "2": {
+                    "Dice": 0.8654198753208654,
+                    "FN": 210,
+                    "FP": 157,
+                    "IoU": 0.7627666451195863,
+                    "TN": 46581,
+                    "TP": 1180,
+                    "n_pred": 1337,
+                    "n_ref": 1390
+                }
+            },
+            "prediction_file": "/home/kali/nnunet_data/nnUNet_results/Dataset004_Hippocampus/nnUNetTrainer_5epochs__nnUNetPlans__2d/fold_0/validation/hippocampus_205.nii.gz",
+            "reference_file": "/home/kali/nnunet_data/nnUNet_preprocessed/Dataset004_Hippocampus/gt_segmentations/hippocampus_205.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9041095890410958,
+                    "FN": 156,
+                    "FP": 159,
+                    "IoU": 0.825,
+                    "TN": 63480,
+                    "TP": 1485,
+                    "n_pred": 1644,
+                    "n_ref": 1641
+                },
+                "2": {
+                    "Dice": 0.896600566572238,
+                    "FN": 88,
+                    "FP": 204,
+                    "IoU": 0.8125802310654685,
+                    "TN": 63722,
+                    "TP": 1266,
+                    "n_pred": 1470,
+                    "n_ref": 1354
+                }
+            },
+            "prediction_file": "/home/kali/nnunet_data/nnUNet_results/Dataset004_Hippocampus/nnUNetTrainer_5epochs__nnUNetPlans__2d/fold_0/validation/hippocampus_210.nii.gz",
+            "reference_file": "/home/kali/nnunet_data/nnUNet_preprocessed/Dataset004_Hippocampus/gt_segmentations/hippocampus_210.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8155072862249106,
+                    "FN": 537,
+                    "FP": 134,
+                    "IoU": 0.6884865366759517,
+                    "TN": 52224,
+                    "TP": 1483,
+                    "n_pred": 1617,
+                    "n_ref": 2020
+                },
+                "2": {
+                    "Dice": 0.8085867620751341,
+                    "FN": 178,
+                    "FP": 250,
+                    "IoU": 0.6786786786786787,
+                    "TN": 53046,
+                    "TP": 904,
+                    "n_pred": 1154,
+                    "n_ref": 1082
+                }
+            },
+            "prediction_file": "/home/kali/nnunet_data/nnUNet_results/Dataset004_Hippocampus/nnUNetTrainer_5epochs__nnUNetPlans__2d/fold_0/validation/hippocampus_217.nii.gz",
+            "reference_file": "/home/kali/nnunet_data/nnUNet_preprocessed/Dataset004_Hippocampus/gt_segmentations/hippocampus_217.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8565149136577708,
+                    "FN": 174,
+                    "FP": 283,
+                    "IoU": 0.7490389895661724,
+                    "TN": 63114,
+                    "TP": 1364,
+                    "n_pred": 1647,
+                    "n_ref": 1538
+                },
+                "2": {
+                    "Dice": 0.7696452626852268,
+                    "FN": 435,
+                    "FP": 78,
+                    "IoU": 0.6255474452554745,
+                    "TN": 63565,
+                    "TP": 857,
+                    "n_pred": 935,
+                    "n_ref": 1292
+                }
+            },
+            "prediction_file": "/home/kali/nnunet_data/nnUNet_results/Dataset004_Hippocampus/nnUNetTrainer_5epochs__nnUNetPlans__2d/fold_0/validation/hippocampus_219.nii.gz",
+            "reference_file": "/home/kali/nnunet_data/nnUNet_preprocessed/Dataset004_Hippocampus/gt_segmentations/hippocampus_219.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9189907038512616,
+                    "FN": 74,
+                    "FP": 170,
+                    "IoU": 0.8501228501228502,
+                    "TN": 56122,
+                    "TP": 1384,
+                    "n_pred": 1554,
+                    "n_ref": 1458
+                },
+                "2": {
+                    "Dice": 0.9093500570125428,
+                    "FN": 124,
+                    "FP": 194,
+                    "IoU": 0.8337689492943021,
+                    "TN": 55837,
+                    "TP": 1595,
+                    "n_pred": 1789,
+                    "n_ref": 1719
+                }
+            },
+            "prediction_file": "/home/kali/nnunet_data/nnUNet_results/Dataset004_Hippocampus/nnUNetTrainer_5epochs__nnUNetPlans__2d/fold_0/validation/hippocampus_229.nii.gz",
+            "reference_file": "/home/kali/nnunet_data/nnUNet_preprocessed/Dataset004_Hippocampus/gt_segmentations/hippocampus_229.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7789473684210526,
+                    "FN": 254,
+                    "FP": 565,
+                    "IoU": 0.6379310344827587,
+                    "TN": 58158,
+                    "TP": 1443,
+                    "n_pred": 2008,
+                    "n_ref": 1697
+                },
+                "2": {
+                    "Dice": 0.7714113389626055,
+                    "FN": 232,
+                    "FP": 526,
+                    "IoU": 0.6278841433480609,
+                    "TN": 58383,
+                    "TP": 1279,
+                    "n_pred": 1805,
+                    "n_ref": 1511
+                }
+            },
+            "prediction_file": "/home/kali/nnunet_data/nnUNet_results/Dataset004_Hippocampus/nnUNetTrainer_5epochs__nnUNetPlans__2d/fold_0/validation/hippocampus_244.nii.gz",
+            "reference_file": "/home/kali/nnunet_data/nnUNet_preprocessed/Dataset004_Hippocampus/gt_segmentations/hippocampus_244.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.812329628853009,
+                    "FN": 462,
+                    "FP": 433,
+                    "IoU": 0.6839689265536724,
+                    "TN": 66072,
+                    "TP": 1937,
+                    "n_pred": 2370,
+                    "n_ref": 2399
+                },
+                "2": {
+                    "Dice": 0.7795338869541923,
+                    "FN": 217,
+                    "FP": 606,
+                    "IoU": 0.6387181738366988,
+                    "TN": 66626,
+                    "TP": 1455,
+                    "n_pred": 2061,
+                    "n_ref": 1672
+                }
+            },
+            "prediction_file": "/home/kali/nnunet_data/nnUNet_results/Dataset004_Hippocampus/nnUNetTrainer_5epochs__nnUNetPlans__2d/fold_0/validation/hippocampus_261.nii.gz",
+            "reference_file": "/home/kali/nnunet_data/nnUNet_preprocessed/Dataset004_Hippocampus/gt_segmentations/hippocampus_261.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8818816231584389,
+                    "FN": 228,
+                    "FP": 229,
+                    "IoU": 0.7887193712436431,
+                    "TN": 69543,
+                    "TP": 1706,
+                    "n_pred": 1935,
+                    "n_ref": 1934
+                },
+                "2": {
+                    "Dice": 0.8545636910732196,
+                    "FN": 204,
+                    "FP": 376,
+                    "IoU": 0.7460595446584939,
+                    "TN": 69422,
+                    "TP": 1704,
+                    "n_pred": 2080,
+                    "n_ref": 1908
+                }
+            },
+            "prediction_file": "/home/kali/nnunet_data/nnUNet_results/Dataset004_Hippocampus/nnUNetTrainer_5epochs__nnUNetPlans__2d/fold_0/validation/hippocampus_264.nii.gz",
+            "reference_file": "/home/kali/nnunet_data/nnUNet_preprocessed/Dataset004_Hippocampus/gt_segmentations/hippocampus_264.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8952551477170994,
+                    "FN": 195,
+                    "FP": 156,
+                    "IoU": 0.8103727714748784,
+                    "TN": 54612,
+                    "TP": 1500,
+                    "n_pred": 1656,
+                    "n_ref": 1695
+                },
+                "2": {
+                    "Dice": 0.881860465116279,
+                    "FN": 187,
+                    "FP": 194,
+                    "IoU": 0.7886855241264559,
+                    "TN": 54660,
+                    "TP": 1422,
+                    "n_pred": 1616,
+                    "n_ref": 1609
+                }
+            },
+            "prediction_file": "/home/kali/nnunet_data/nnUNet_results/Dataset004_Hippocampus/nnUNetTrainer_5epochs__nnUNetPlans__2d/fold_0/validation/hippocampus_277.nii.gz",
+            "reference_file": "/home/kali/nnunet_data/nnUNet_preprocessed/Dataset004_Hippocampus/gt_segmentations/hippocampus_277.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.772399588053553,
+                    "FN": 242,
+                    "FP": 421,
+                    "IoU": 0.6291946308724832,
+                    "TN": 53860,
+                    "TP": 1125,
+                    "n_pred": 1546,
+                    "n_ref": 1367
+                },
+                "2": {
+                    "Dice": 0.78839590443686,
+                    "FN": 322,
+                    "FP": 174,
+                    "IoU": 0.6507042253521127,
+                    "TN": 54228,
+                    "TP": 924,
+                    "n_pred": 1098,
+                    "n_ref": 1246
+                }
+            },
+            "prediction_file": "/home/kali/nnunet_data/nnUNet_results/Dataset004_Hippocampus/nnUNetTrainer_5epochs__nnUNetPlans__2d/fold_0/validation/hippocampus_280.nii.gz",
+            "reference_file": "/home/kali/nnunet_data/nnUNet_preprocessed/Dataset004_Hippocampus/gt_segmentations/hippocampus_280.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8907035175879398,
+                    "FN": 144,
+                    "FP": 204,
+                    "IoU": 0.8029445073612684,
+                    "TN": 74824,
+                    "TP": 1418,
+                    "n_pred": 1622,
+                    "n_ref": 1562
+                },
+                "2": {
+                    "Dice": 0.8703051643192489,
+                    "FN": 127,
+                    "FP": 315,
+                    "IoU": 0.7703896103896104,
+                    "TN": 74665,
+                    "TP": 1483,
+                    "n_pred": 1798,
+                    "n_ref": 1610
+                }
+            },
+            "prediction_file": "/home/kali/nnunet_data/nnUNet_results/Dataset004_Hippocampus/nnUNetTrainer_5epochs__nnUNetPlans__2d/fold_0/validation/hippocampus_286.nii.gz",
+            "reference_file": "/home/kali/nnunet_data/nnUNet_preprocessed/Dataset004_Hippocampus/gt_segmentations/hippocampus_286.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8834355828220859,
+                    "FN": 194,
+                    "FP": 243,
+                    "IoU": 0.7912087912087912,
+                    "TN": 77707,
+                    "TP": 1656,
+                    "n_pred": 1899,
+                    "n_ref": 1850
+                },
+                "2": {
+                    "Dice": 0.8532086256170434,
+                    "FN": 353,
+                    "FP": 212,
+                    "IoU": 0.7439963751699139,
+                    "TN": 77593,
+                    "TP": 1642,
+                    "n_pred": 1854,
+                    "n_ref": 1995
+                }
+            },
+            "prediction_file": "/home/kali/nnunet_data/nnUNet_results/Dataset004_Hippocampus/nnUNetTrainer_5epochs__nnUNetPlans__2d/fold_0/validation/hippocampus_288.nii.gz",
+            "reference_file": "/home/kali/nnunet_data/nnUNet_preprocessed/Dataset004_Hippocampus/gt_segmentations/hippocampus_288.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8779940119760479,
+                    "FN": 109,
+                    "FP": 217,
+                    "IoU": 0.7825216811207472,
+                    "TN": 60241,
+                    "TP": 1173,
+                    "n_pred": 1390,
+                    "n_ref": 1282
+                },
+                "2": {
+                    "Dice": 0.8460817983140806,
+                    "FN": 101,
+                    "FP": 392,
+                    "IoU": 0.7332251082251082,
+                    "TN": 59892,
+                    "TP": 1355,
+                    "n_pred": 1747,
+                    "n_ref": 1456
+                }
+            },
+            "prediction_file": "/home/kali/nnunet_data/nnUNet_results/Dataset004_Hippocampus/nnUNetTrainer_5epochs__nnUNetPlans__2d/fold_0/validation/hippocampus_289.nii.gz",
+            "reference_file": "/home/kali/nnunet_data/nnUNet_preprocessed/Dataset004_Hippocampus/gt_segmentations/hippocampus_289.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8680996580361504,
+                    "FN": 321,
+                    "FP": 219,
+                    "IoU": 0.7669400086318515,
+                    "TN": 63833,
+                    "TP": 1777,
+                    "n_pred": 1996,
+                    "n_ref": 2098
+                },
+                "2": {
+                    "Dice": 0.832016850974197,
+                    "FN": 240,
+                    "FP": 398,
+                    "IoU": 0.7123534715960325,
+                    "TN": 63932,
+                    "TP": 1580,
+                    "n_pred": 1978,
+                    "n_ref": 1820
+                }
+            },
+            "prediction_file": "/home/kali/nnunet_data/nnUNet_results/Dataset004_Hippocampus/nnUNetTrainer_5epochs__nnUNetPlans__2d/fold_0/validation/hippocampus_296.nii.gz",
+            "reference_file": "/home/kali/nnunet_data/nnUNet_preprocessed/Dataset004_Hippocampus/gt_segmentations/hippocampus_296.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8343868520859671,
+                    "FN": 329,
+                    "FP": 195,
+                    "IoU": 0.7158351409978309,
+                    "TN": 48136,
+                    "TP": 1320,
+                    "n_pred": 1515,
+                    "n_ref": 1649
+                },
+                "2": {
+                    "Dice": 0.7961595273264401,
+                    "FN": 302,
+                    "FP": 250,
+                    "IoU": 0.6613496932515337,
+                    "TN": 48350,
+                    "TP": 1078,
+                    "n_pred": 1328,
+                    "n_ref": 1380
+                }
+            },
+            "prediction_file": "/home/kali/nnunet_data/nnUNet_results/Dataset004_Hippocampus/nnUNetTrainer_5epochs__nnUNetPlans__2d/fold_0/validation/hippocampus_305.nii.gz",
+            "reference_file": "/home/kali/nnunet_data/nnUNet_preprocessed/Dataset004_Hippocampus/gt_segmentations/hippocampus_305.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9231894659839064,
+                    "FN": 118,
+                    "FP": 197,
+                    "IoU": 0.8573369565217391,
+                    "TN": 70752,
+                    "TP": 1893,
+                    "n_pred": 2090,
+                    "n_ref": 2011
+                },
+                "2": {
+                    "Dice": 0.9142335766423357,
+                    "FN": 140,
+                    "FP": 142,
+                    "IoU": 0.8420168067226891,
+                    "TN": 71175,
+                    "TP": 1503,
+                    "n_pred": 1645,
+                    "n_ref": 1643
+                }
+            },
+            "prediction_file": "/home/kali/nnunet_data/nnUNet_results/Dataset004_Hippocampus/nnUNetTrainer_5epochs__nnUNetPlans__2d/fold_0/validation/hippocampus_308.nii.gz",
+            "reference_file": "/home/kali/nnunet_data/nnUNet_preprocessed/Dataset004_Hippocampus/gt_segmentations/hippocampus_308.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8082319925163705,
+                    "FN": 360,
+                    "FP": 255,
+                    "IoU": 0.6781789638932496,
+                    "TN": 55311,
+                    "TP": 1296,
+                    "n_pred": 1551,
+                    "n_ref": 1656
+                },
+                "2": {
+                    "Dice": 0.8164685416062627,
+                    "FN": 221,
+                    "FP": 412,
+                    "IoU": 0.6898579127878491,
+                    "TN": 55181,
+                    "TP": 1408,
+                    "n_pred": 1820,
+                    "n_ref": 1629
+                }
+            },
+            "prediction_file": "/home/kali/nnunet_data/nnUNet_results/Dataset004_Hippocampus/nnUNetTrainer_5epochs__nnUNetPlans__2d/fold_0/validation/hippocampus_317.nii.gz",
+            "reference_file": "/home/kali/nnunet_data/nnUNet_preprocessed/Dataset004_Hippocampus/gt_segmentations/hippocampus_317.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8793832380004973,
+                    "FN": 324,
+                    "FP": 161,
+                    "IoU": 0.7847314691522415,
+                    "TN": 50235,
+                    "TP": 1768,
+                    "n_pred": 1929,
+                    "n_ref": 2092
+                },
+                "2": {
+                    "Dice": 0.881875,
+                    "FN": 140,
+                    "FP": 238,
+                    "IoU": 0.7887087758524315,
+                    "TN": 50699,
+                    "TP": 1411,
+                    "n_pred": 1649,
+                    "n_ref": 1551
+                }
+            },
+            "prediction_file": "/home/kali/nnunet_data/nnUNet_results/Dataset004_Hippocampus/nnUNetTrainer_5epochs__nnUNetPlans__2d/fold_0/validation/hippocampus_327.nii.gz",
+            "reference_file": "/home/kali/nnunet_data/nnUNet_preprocessed/Dataset004_Hippocampus/gt_segmentations/hippocampus_327.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7802037845705968,
+                    "FN": 624,
+                    "FP": 282,
+                    "IoU": 0.639618138424821,
+                    "TN": 61011,
+                    "TP": 1608,
+                    "n_pred": 1890,
+                    "n_ref": 2232
+                },
+                "2": {
+                    "Dice": 0.751086641553173,
+                    "FN": 469,
+                    "FP": 390,
+                    "IoU": 0.6013921113689095,
+                    "TN": 61370,
+                    "TP": 1296,
+                    "n_pred": 1686,
+                    "n_ref": 1765
+                }
+            },
+            "prediction_file": "/home/kali/nnunet_data/nnUNet_results/Dataset004_Hippocampus/nnUNetTrainer_5epochs__nnUNetPlans__2d/fold_0/validation/hippocampus_330.nii.gz",
+            "reference_file": "/home/kali/nnunet_data/nnUNet_preprocessed/Dataset004_Hippocampus/gt_segmentations/hippocampus_330.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.878622668579627,
+                    "FN": 272,
+                    "FP": 151,
+                    "IoU": 0.7835209825997953,
+                    "TN": 58106,
+                    "TP": 1531,
+                    "n_pred": 1682,
+                    "n_ref": 1803
+                },
+                "2": {
+                    "Dice": 0.8580481622306717,
+                    "FN": 170,
+                    "FP": 278,
+                    "IoU": 0.7513873473917869,
+                    "TN": 58258,
+                    "TP": 1354,
+                    "n_pred": 1632,
+                    "n_ref": 1524
+                }
+            },
+            "prediction_file": "/home/kali/nnunet_data/nnUNet_results/Dataset004_Hippocampus/nnUNetTrainer_5epochs__nnUNetPlans__2d/fold_0/validation/hippocampus_332.nii.gz",
+            "reference_file": "/home/kali/nnunet_data/nnUNet_preprocessed/Dataset004_Hippocampus/gt_segmentations/hippocampus_332.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8685491723466408,
+                    "FN": 223,
+                    "FP": 317,
+                    "IoU": 0.7676419965576592,
+                    "TN": 66089,
+                    "TP": 1784,
+                    "n_pred": 2101,
+                    "n_ref": 2007
+                },
+                "2": {
+                    "Dice": 0.8305295950155763,
+                    "FN": 283,
+                    "FP": 261,
+                    "IoU": 0.7101758124667021,
+                    "TN": 66536,
+                    "TP": 1333,
+                    "n_pred": 1594,
+                    "n_ref": 1616
+                }
+            },
+            "prediction_file": "/home/kali/nnunet_data/nnUNet_results/Dataset004_Hippocampus/nnUNetTrainer_5epochs__nnUNetPlans__2d/fold_0/validation/hippocampus_338.nii.gz",
+            "reference_file": "/home/kali/nnunet_data/nnUNet_preprocessed/Dataset004_Hippocampus/gt_segmentations/hippocampus_338.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8380024360535931,
+                    "FN": 185,
+                    "FP": 214,
+                    "IoU": 0.7211740041928721,
+                    "TN": 56369,
+                    "TP": 1032,
+                    "n_pred": 1246,
+                    "n_ref": 1217
+                },
+                "2": {
+                    "Dice": 0.8021570610043816,
+                    "FN": 183,
+                    "FP": 404,
+                    "IoU": 0.6696679797411368,
+                    "TN": 56023,
+                    "TP": 1190,
+                    "n_pred": 1594,
+                    "n_ref": 1373
+                }
+            },
+            "prediction_file": "/home/kali/nnunet_data/nnUNet_results/Dataset004_Hippocampus/nnUNetTrainer_5epochs__nnUNetPlans__2d/fold_0/validation/hippocampus_349.nii.gz",
+            "reference_file": "/home/kali/nnunet_data/nnUNet_preprocessed/Dataset004_Hippocampus/gt_segmentations/hippocampus_349.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8420672208167691,
+                    "FN": 310,
+                    "FP": 127,
+                    "IoU": 0.7272159800249688,
+                    "TN": 56708,
+                    "TP": 1165,
+                    "n_pred": 1292,
+                    "n_ref": 1475
+                },
+                "2": {
+                    "Dice": 0.852511125238398,
+                    "FN": 126,
+                    "FP": 338,
+                    "IoU": 0.7429362880886426,
+                    "TN": 56505,
+                    "TP": 1341,
+                    "n_pred": 1679,
+                    "n_ref": 1467
+                }
+            },
+            "prediction_file": "/home/kali/nnunet_data/nnUNet_results/Dataset004_Hippocampus/nnUNetTrainer_5epochs__nnUNetPlans__2d/fold_0/validation/hippocampus_350.nii.gz",
+            "reference_file": "/home/kali/nnunet_data/nnUNet_preprocessed/Dataset004_Hippocampus/gt_segmentations/hippocampus_350.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8690078037904125,
+                    "FN": 304,
+                    "FP": 166,
+                    "IoU": 0.7683587974371612,
+                    "TN": 65903,
+                    "TP": 1559,
+                    "n_pred": 1725,
+                    "n_ref": 1863
+                },
+                "2": {
+                    "Dice": 0.8800475059382423,
+                    "FN": 151,
+                    "FP": 253,
+                    "IoU": 0.7857900318133616,
+                    "TN": 66046,
+                    "TP": 1482,
+                    "n_pred": 1735,
+                    "n_ref": 1633
+                }
+            },
+            "prediction_file": "/home/kali/nnunet_data/nnUNet_results/Dataset004_Hippocampus/nnUNetTrainer_5epochs__nnUNetPlans__2d/fold_0/validation/hippocampus_356.nii.gz",
+            "reference_file": "/home/kali/nnunet_data/nnUNet_preprocessed/Dataset004_Hippocampus/gt_segmentations/hippocampus_356.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7534983853606028,
+                    "FN": 469,
+                    "FP": 218,
+                    "IoU": 0.6044905008635578,
+                    "TN": 57763,
+                    "TP": 1050,
+                    "n_pred": 1268,
+                    "n_ref": 1519
+                },
+                "2": {
+                    "Dice": 0.7647628267182962,
+                    "FN": 183,
+                    "FP": 546,
+                    "IoU": 0.6191222570532915,
+                    "TN": 57586,
+                    "TP": 1185,
+                    "n_pred": 1731,
+                    "n_ref": 1368
+                }
+            },
+            "prediction_file": "/home/kali/nnunet_data/nnUNet_results/Dataset004_Hippocampus/nnUNetTrainer_5epochs__nnUNetPlans__2d/fold_0/validation/hippocampus_358.nii.gz",
+            "reference_file": "/home/kali/nnunet_data/nnUNet_preprocessed/Dataset004_Hippocampus/gt_segmentations/hippocampus_358.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8789838337182448,
+                    "FN": 220,
+                    "FP": 304,
+                    "IoU": 0.7840955912649361,
+                    "TN": 68709,
+                    "TP": 1903,
+                    "n_pred": 2207,
+                    "n_ref": 2123
+                },
+                "2": {
+                    "Dice": 0.8786393773421736,
+                    "FN": 230,
+                    "FP": 191,
+                    "IoU": 0.7835475578406169,
+                    "TN": 69191,
+                    "TP": 1524,
+                    "n_pred": 1715,
+                    "n_ref": 1754
+                }
+            },
+            "prediction_file": "/home/kali/nnunet_data/nnUNet_results/Dataset004_Hippocampus/nnUNetTrainer_5epochs__nnUNetPlans__2d/fold_0/validation/hippocampus_374.nii.gz",
+            "reference_file": "/home/kali/nnunet_data/nnUNet_preprocessed/Dataset004_Hippocampus/gt_segmentations/hippocampus_374.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9197190165579529,
+                    "FN": 154,
+                    "FP": 166,
+                    "IoU": 0.8513701811425918,
+                    "TN": 57751,
+                    "TP": 1833,
+                    "n_pred": 1999,
+                    "n_ref": 1987
+                },
+                "2": {
+                    "Dice": 0.8876435976463996,
+                    "FN": 243,
+                    "FP": 158,
+                    "IoU": 0.7979848866498741,
+                    "TN": 57919,
+                    "TP": 1584,
+                    "n_pred": 1742,
+                    "n_ref": 1827
+                }
+            },
+            "prediction_file": "/home/kali/nnunet_data/nnUNet_results/Dataset004_Hippocampus/nnUNetTrainer_5epochs__nnUNetPlans__2d/fold_0/validation/hippocampus_394.nii.gz",
+            "reference_file": "/home/kali/nnunet_data/nnUNet_preprocessed/Dataset004_Hippocampus/gt_segmentations/hippocampus_394.nii.gz"
+        }
+    ]
+}
